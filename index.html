@@ -1,1 +1,141 @@
 
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SUNORA STUDIO</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #141612;
+  color: #f4ede1;
+  font-family: Arial, sans-serif;
+}
+
+main {
+  min-height: 100vh;
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 30px 20px;
+  background: radial-gradient(
+    ellipse at center,
+    #30291c,
+    #141612 70%
+  );
+}
+
+.label {
+  font-size: 10px;
+  letter-spacing: 4px;
+  color: #d5b67c;
+}
+
+.sun {
+  color: #d5b67c;
+  font-size: 100px;
+  animation: rotate 50s linear infinite;
+  margin: 20px 0;
+}
+
+h1 {
+  font-family: Georgia, serif;
+  font-size: clamp(36px, 9vw, 90px);
+  font-weight: 400;
+  letter-spacing: 7px;
+  color: #d5b67c;
+  margin: 0;
+}
+
+.studio {
+  letter-spacing: 8px;
+  color: #d5b67c;
+  margin-top: 15px;
+}
+
+.line {
+  width: 60px;
+  height: 1px;
+  background: #d5b67c;
+  margin: 35px 0;
+}
+
+h2 {
+  font-family: Georgia, serif;
+  font-size: clamp(25px, 5vw, 45px);
+  font-weight: 400;
+  margin: 0;
+}
+
+.services {
+  font-size: 13px;
+  line-height: 2;
+  color: #b8b4aa;
+  margin: 25px 0;
+}
+
+.soon {
+  border: 1px solid #d5b67c;
+  padding: 16px 30px;
+  color: #d5b67c;
+  letter-spacing: 3px;
+  font-size: 11px;
+}
+
+footer {
+  margin-top: 50px;
+  font-size: 10px;
+  letter-spacing: 2px;
+  color: #999589;
+}
+
+@keyframes rotate {
+  to { transform: rotate(360deg); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sun { animation: none; }
+}
+</style>
+</head>
+
+<body>
+
+<main>
+
+<p class="label">INDEPENDENT DIGITAL STUDIO</p>
+
+<div class="sun" aria-hidden="true">☼</div>
+
+<h1>SUNORA</h1>
+
+<div class="studio">STUDIO</div>
+
+<div class="line"></div>
+
+<h2>Bringing Ideas to Light.</h2>
+
+<p class="services">
+Web Design · Shopify Development
+<br>
+Digital Experiences
+</p>
+
+<div class="soon">COMING SOON</div>
+
+<footer>© 2026 SUNORA STUDIO</footer>
+
+</main>
+
+</body>
+</html>
